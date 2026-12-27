@@ -81,7 +81,7 @@ export default function AboutSection() {
             </p>
 
             <section className="mt-8 border-t border-slate-200 pt-6">
-              <h3 className="text-xl md:text-2xl font-semibold text-slate-800">
+              <h3 className="text-xl md:text-2xl font-semibold text-primary">
                 {t.about.security.title}
               </h3>
               <ul className="mt-5 space-y-4">
@@ -94,7 +94,7 @@ export default function AboutSection() {
                       ✓
                     </span>
                     <div>
-                      <p className="font-semibold text-slate-800">{item.title}</p>
+                      <p className="font-semibold text-primary">{item.title}</p>
                       <p className="mt-1 text-sm leading-relaxed text-gray-600">{item.description}</p>
                     </div>
                   </li>
