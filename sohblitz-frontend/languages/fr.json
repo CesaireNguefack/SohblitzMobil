@@ -15,11 +15,28 @@
     "subtitle": "Des services de nettoyage rapides, fiables et de qualité directement sur place à Braunschweig et ses environs"
   },
   "footer": {
-  "title": "Services de nettoyage professionnels en Allemagne. Solutions rapides, fiables et 100 % sans produits chimiques pour votre maison et votre entreprise.",
+  "title": "Services de nettoyage professionnels en Allemagne. Nettoyage rapide, fiable et hygiénique avec des produits professionnels pour votre maison et votre entreprise.",
   "navigation": "Navigation",
   "sublime": "Tous droits réservés. Conçu et développé par "
 },
   "about": {
+    "security": {
+      "title": "Votre sécurité chez Sohblitz-Mobil",
+      "items": [
+        {
+          "title": "Membre de la chambre des métiers de Braunschweig-Lüneburg-Stade",
+          "description": "Nous sommes une entreprise immatriculée à Braunschweig."
+        },
+        {
+          "title": "Assurance responsabilité civile professionnelle",
+          "description": "Si un dommage survient pendant notre intervention, notre responsabilité civile professionnelle nous couvre dans le cadre de notre contrat."
+        },
+        {
+          "title": "À votre écoute personnellement",
+          "description": "Vous échangez directement avec le propriétaire."
+        }
+      ]
+    },
     "quality": "Qualité supérieure",
     "title": "Qui nous sommes",
     "description": "En tant que propriétaire, \nEmerant Dass Kuietche Soh\n basé à Braunschweig, je garantis personnellement des résultats impeccables – que ce soit pour des particuliers ou des entreprises.",
@@ -64,17 +81,17 @@
     "title": "Nos services",
     "title2":"Nos tarifs",
     "subtitle1": "Frais de déplacement à Braunschweig :",
-    "subtitle2": "5€ à 10€",
+    "subtitle2": "10 à 25 € au forfait",
     "besichtigungstermin": "Rendez-vous de visite gratuit",
     "subtitle22": "Hors Braunschweig :",
-    "subtitle3": "0,65€ / km.",
+    "subtitle3": "0,75 € / km",
     "subtitle4": "Montant minimum de commande :",
     "subtitle5": "50€.",
     "subtitle6": "Réductions disponibles pour les contrats à long terme.",
     "footer0": "Sohblitz-Mobil :",
-    "footer": "100% sans produits chimiques & hygiénique  \n Les prix varient selon la surface, le niveau de saleté et l’accessibilité. \n Des services supplémentaires comme l’imprégnation ou le nettoyage des joints sont possibles.",
+    "footer": "Nettoyage hygiénique avec des produits professionnels  \n Les prix varient selon la surface, le niveau de saleté et l’accessibilité. \n Des services supplémentaires comme l’imprégnation ou le nettoyage des joints sont possibles.",
     "price": "Prix",
-    "detailfooter": "Nous sommes disponibles à Braunschweig et ses environs – rapides, fiables et 100 % sans produits chimiques."
+    "detailfooter": "Nous sommes disponibles à Braunschweig et ses environs – rapides et fiables."
   },
   "teamsection": {
     "title": "Nettoyage professionnel pour votre domicile",
@@ -313,8 +330,8 @@
           "Le paiement doit être effectué dans un délai de 7 jours après réception de la facture par virement bancaire.",
           "Frais de rappel : 5 €.",
           "Montant minimum de commande : 50 €.",
-          "Frais de déplacement à Braunschweig : 0,50 €/km.",
-          "Frais de déplacement hors Braunschweig : 0,75 €/km."
+          "Frais de déplacement à Braunschweig : forfait de 10 à 25 €.",
+          "Frais de déplacement hors Braunschweig : 0,75 € / km."
         ]
       },
       {

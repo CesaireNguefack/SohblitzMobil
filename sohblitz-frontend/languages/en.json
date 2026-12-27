@@ -15,7 +15,7 @@
     "subtitle": "Fast, reliable, and high-quality cleaning services delivered on-site in Braunschweig and the surrounding area"
   },
   "footer": {
-    "title": "Professional cleaning services in Germany. Fast, reliable and  100% chemical-free solutions for your home and business.",
+    "title": "Professional cleaning services in Germany. Fast, reliable and hygienic cleaning with professional products for your home and business.",
     "navigation": "Navigation",
     "sublime": "All rights reserved. Designed and developed by "
   },
@@ -73,6 +73,23 @@
     "addresse":"Braunschweig, Wolfsburg, Salzgitter, Gifhorn and surrounding areas."
   },
   "about": {
+    "security": {
+      "title": "Your safety at Sohblitz-Mobil",
+      "items": [
+        {
+          "title": "Member of the Braunschweig-Lüneburg-Stade Chamber of Crafts",
+          "description": "We are a registered business based in Braunschweig."
+        },
+        {
+          "title": "Business liability insured",
+          "description": "If damage occurs during our work, we are covered within the terms of our business liability insurance."
+        },
+        {
+          "title": "Personal service",
+          "description": "You speak directly with the owner."
+        }
+      ]
+    },
     "quality": "High Quality",
     "title": "Who we are",
     "description": "As the owner, \nEmerant Dass Kuietche Soh\n based in Braunschweig, I personally ensure spotless results – whether for private or commercial clients.",
@@ -83,17 +100,17 @@
     "title": "Our Services",
      "title2": "Our Prices",
     "subtitle1": "Travel costs within Braunschweig:",
-    "subtitle2": "5€ to 10€",
+    "subtitle2": "€10–25 flat rate",
     "besichtigungstermin": "Free inspection appointment",
     "subtitle22": "Outside Braunschweig:",
-    "subtitle3": "0.65€ / km.",
+    "subtitle3": "€0.75 / km",
     "subtitle4": "Minimum order value:",
     "subtitle5": "50€.",
     "subtitle6": "Discounts available for long-term contracts.",
     "footer0": "Sohblitz-Mobil:",
     "price": "Prices",
-    "detailfooter": "We are available in Braunschweig and surrounding areas – fast, reliable, and 100% chemical-free.",
-    "footer": "100% chemical-free & hygienic  \n Prices vary depending on surface area, level of dirt, and accessibility. \n Additional services such as impregnation or joint cleaning are available."
+    "detailfooter": "We are available in Braunschweig and surrounding areas – fast and reliable.",
+    "footer": "Hygienic cleaning with professional cleaning products  \n Prices vary depending on surface area, level of dirt, and accessibility. \n Additional services such as impregnation or joint cleaning are available."
   },
   "teamsection": {
     "title": "Professional Cleaning for Your Home",
@@ -313,8 +330,8 @@
           "Payment must be made within 7 days after invoicing by bank transfer.",
           "Reminder fee: 5€.",
           "Minimum order value: 50€.",
-          "Travel costs within Braunschweig: 0.50€ per km.",
-          "Travel costs outside Braunschweig: 0.75€ per km."
+          "Travel costs within Braunschweig: €10–25 flat rate.",
+          "Travel costs outside Braunschweig: €0.75 per km."
         ]
       },
       {

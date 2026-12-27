@@ -16,7 +16,7 @@
     "id": 1,
     "title": "Building Cleaning",
     "description1": "– Regular maintenance or deep cleaning for houses and apartments.",
-    "description": "100% chemical-free building cleaning using steam technology. Ideal for households, AirBnB, holiday rentals, commercial spaces, restaurants, warehouses, and industrial facilities.",
+    "description": "Hygienic building cleaning using steam technology and professional cleaning products. Ideal for households, AirBnB, holiday rentals, commercial spaces, restaurants, warehouses, and industrial facilities.",
     "pricing": [
       "25€ – 35€ per hour"
     ],
@@ -30,7 +30,7 @@
     "id": 2,
     "title": "Office and Practice Cleaning",
     "description1": "– Hygienic cleaning for offices and practices with disinfection.",
-    "description": "Professional cleaning for offices and practices to ensure a healthy working environment. Chemical-free disinfection.",
+    "description": "Professional cleaning for offices and practices to ensure a healthy working environment. Hygienic cleaning with professional cleaning products.",
     "pricing": [
       "30€ – 40€ per hour"
     ],
@@ -73,7 +73,7 @@
     "id": 5,
     "title": "Car Interior Cleaning",
     "description1": "– A fresh interior for your vehicle.",
-    "description": "Chemical-free steam cleaning of the vehicle interior. Removes odors, germs, and dirt.  Full interior service including: \n- Vacuuming (including trunk) \n- Cleaning of plastic surfaces (dashboard, air vents) \n- Interior window cleaning \n- Seat shampooing (extraction machine) \n- Stain removal \n- Floor mat cleaning",
+    "description": "Hygienic steam cleaning of the vehicle interior with professional cleaning products. Removes odors, germs, and dirt.  Full interior service including: \n- Vacuuming (including trunk) \n- Cleaning of plastic surfaces (dashboard, air vents) \n- Interior window cleaning \n- Seat shampooing (extraction machine) \n- Stain removal \n- Floor mat cleaning",
     "pricing": [
       "Basic cleaning: 40€ – 130€",
       "Deep cleaning: 130€ – 250€",

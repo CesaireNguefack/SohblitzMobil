@@ -15,7 +15,7 @@
     "id": 1,
     "title": "Gebäudereinigung",
     "description1": "– Regelmäßige Unterhalts- oder Grundreinigung für Häuser und Wohnungen.",
-    "description": "100% chemiefreie Gebäudereinigung mit Dampftechnologie. Ideal für Haushalte, AirBnB, Ferienwohnungen, gewerblich raume, Restaurant, Lagerfläche und Industrie Anlage",
+    "description": "Hygienische Gebäudereinigung mit Dampftechnologie und professionellen Reinigungsmitteln. Ideal für Haushalte, AirBnB, Ferienwohnungen, gewerblich raume, Restaurant, Lagerfläche und Industrie Anlage",
     "pricing": [
       "25€ – 35€ pro Stunde"
     ],
@@ -29,7 +29,7 @@
     "id": 2,
     "title": "Büro und Praxisreinigung",
     "description1": "– Hygienische Reinigung für Büros und Praxen mit Desinfektion.",
-    "description": "Professionelle Reinigung für Büros und Praxen für ein gesundes Arbeitsklima. Desinfektion ohne Chemie.",
+    "description": "Professionelle Reinigung für Büros und Praxen für ein gesundes Arbeitsklima. Hygienische Reinigung mit professionellen Reinigungsmitteln.",
     "pricing": [
       "30€ – 40€ pro Stunde"
     ],
@@ -72,7 +72,7 @@
     "id": 5,
     "title": "Autoinnenreinigung",
     "description1": "– Frischer Innenraum für dein Fahrzeug.",
-    "description": "Dampfreinigung des Fahrzeuginnenraums ohne Chemie. Entfernt Gerüche, Keime und Schmutz. Innenraum komplett + Sitze: Staubsaugen (inkl. Kofferraum)Kunststoffreinigung Armaturen + Lüftung, Scheiben innen, Sitze shampoonieren (Waschsauger), Flecken entfernen, Fußmatten reinigen",
+    "description": "Hygienische Dampfreinigung des Fahrzeuginnenraums mit professionellen Reinigungsmitteln. Entfernt Gerüche, Keime und Schmutz. Innenraum komplett + Sitze: Staubsaugen (inkl. Kofferraum)Kunststoffreinigung Armaturen + Lüftung, Scheiben innen, Sitze shampoonieren (Waschsauger), Flecken entfernen, Fußmatten reinigen",
     "pricing": [
       "Basisreinigung: 40€ – 130€",
       "Intensivreinigung: 130€ – 250€",

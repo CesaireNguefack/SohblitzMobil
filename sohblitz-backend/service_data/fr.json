@@ -15,7 +15,7 @@
     "id": 1,
     "title": "Nettoyage de bâtiments",
     "description1": "– Nettoyage régulier ou en profondeur pour maisons et appartements.",
-    "description": "Nettoyage de bâtiments 100 % sans produits chimiques grâce à la technologie vapeur. Idéal pour les ménages, AirBnB, locations de vacances, locaux commerciaux, restaurants, entrepôts et installations industrielles.",
+    "description": "Nettoyage hygiénique des bâtiments à la vapeur avec des produits professionnels. Idéal pour les ménages, AirBnB, locations de vacances, locaux commerciaux, restaurants, entrepôts et installations industrielles.",
     "pricing": [
       "25€ – 35€ par heure"
     ],
@@ -29,7 +29,7 @@
     "id": 2,
     "title": "Nettoyage de bureaux et cabinets",
     "description1": "– Nettoyage hygiénique pour bureaux et cabinets avec désinfection.",
-    "description": "Nettoyage professionnel pour bureaux et cabinets afin d’assurer un environnement de travail sain. Désinfection sans produits chimiques.",
+    "description": "Nettoyage professionnel pour bureaux et cabinets afin d’assurer un environnement de travail sain. Nettoyage hygiénique avec des produits professionnels.",
     "pricing": [
       "30€ – 40€ par heure"
     ],
@@ -72,7 +72,7 @@
     "id": 5,
     "title": "Nettoyage intérieur automobile",
     "description1": "– Un intérieur propre et frais pour votre véhicule.",
-    "description": "Nettoyage intérieur du véhicule à la vapeur sans produits chimiques. Élimine les odeurs, les germes et la saleté. Prestation complète incluant :\n- Aspiration (y compris le coffre) \n- Nettoyage des surfaces plastiques (tableau de bord, aérations) \n- Nettoyage des vitres intérieures \n- Shampouinage des sièges (injecteur-extracteur) \n- Élimination des taches \n- Nettoyage des tapis",
+    "description": "Nettoyage hygiénique de l’intérieur du véhicule à la vapeur avec des produits professionnels. Élimine les odeurs, les germes et la saleté. Prestation complète incluant :\n- Aspiration (y compris le coffre) \n- Nettoyage des surfaces plastiques (tableau de bord, aérations) \n- Nettoyage des vitres intérieures \n- Shampouinage des sièges (injecteur-extracteur) \n- Élimination des taches \n- Nettoyage des tapis",
     "pricing": [
       "Nettoyage de base : 40€ – 130€",
       "Nettoyage intensif : 130€ – 250€",

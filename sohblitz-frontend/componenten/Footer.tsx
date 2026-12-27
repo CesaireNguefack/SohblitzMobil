@@ -25,7 +25,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-10">
           {/* Brand */}
           <div>
-            <h2 className="text-xl font-bold mb-4">Sohblit-Mobli</h2>
+            <h2 className="text-xl font-bold mb-4">Sohblitz-Mobil</h2>
             <p className="text-sm leading-relaxed">
               {t.footer.title}
             </p>
@@ -165,7 +165,7 @@ export default function Footer() {
 
         {/* Bottom Section */}
         <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
-          <p>© {new Date().getFullYear()} "YourBrand:" {t.footer.sublime}<Link href="https://sublimeprod.com" target="_blank" rel="noopener noreferrer" >Sublimeprod</Link> </p>
+          <p>© {new Date().getFullYear()} Sohblitz-Mobil · {t.footer.sublime}<Link href="https://sublimeprod.com" target="_blank" rel="noopener noreferrer" >Sublimeprod</Link> </p>
 
         </div>
       </div>

@@ -35,7 +35,7 @@
 },
 
   "footer": {
-    "title": "Professionelle Reinigungsdienste in Deutschland. Schnelle, zuverlässige und 100 % chemiefreie Lösungen für Ihr Zuhause und Ihr Unternehmen.",
+    "title": "Professionelle Reinigungsdienste in Deutschland. Schnelle, zuverlässige und hygienische Reinigung mit professionellen Reinigungsmitteln für Ihr Zuhause und Ihr Unternehmen.",
     "navigation": "Navigation",
     "sublime": "Alle Rechte vorbehalten.  Designed und entwickelt von "
   },
@@ -74,6 +74,23 @@
     "addresse":"Braunschweig, Wolfsburg, Salzgitter, Gifhorn und Umgebung."
   },
   "about": {
+    "security": {
+      "title": "Ihre Sicherheit bei Sohblitz-Mobil",
+      "items": [
+        {
+          "title": "Mitglied der Handwerkskammer Braunschweig-Lüneburg-Stade",
+          "description": "Wir sind ein eingetragener Betrieb aus Braunschweig."
+        },
+        {
+          "title": "Betriebshaftpflichtversichert",
+          "description": "Sollte bei unserer Arbeit ein Schaden entstehen, sind wir im Rahmen unserer Betriebshaftpflicht abgesichert."
+        },
+        {
+          "title": "Persönlich für Sie da",
+          "description": "Sie sprechen direkt mit dem Inhaber."
+        }
+      ]
+    },
     "quality": "Hohe Qualität",
     "title": "Wer wir sind",
     "description": "Als Inhaber \nEmerant Dass Kuietche Soh\n aus Braunschweig sorge ich persönlich für blitzsaubere Ergebnisse – ob privat oder gewerblich.",
@@ -84,17 +101,17 @@
     "title": "Unsere Dienste ",
     "title2": "Unsere Preise",
     "subtitle1": "Fahrtkosten innerhalb Braunschweig:",
-    "subtitle2": "5€ bis 10€ ",
+    "subtitle2": "10–25 € pauschal",
     "besichtigungstermin": "Kostenlos Besichtigungstermin",
     "price": "Preise",
-    "detailfooter": " Wir sind in Braunschweig und Umgebung verfügbar – schnell, zuverlässig und 100% chemiefrei.",
+    "detailfooter": " Wir sind in Braunschweig und Umgebung verfügbar – schnell und zuverlässig.",
     "subtitle22": " Außerhalb Braunschweig:",
-    "subtitle3": "0,65€ / km.",
+    "subtitle3": "0,75 € / km",
     "subtitle4": "Mindestbestellwert:",
     "subtitle5": "50€.",
     "subtitle6": "Rabatte bei Dauerverträgen verfügbar.",
     "footer0": "Sohblitz-Mobil:",
-    "footer": "100% chemiefrei & hygienisch  \n Preise variieren je nach Fläche, Verschmutzung und Zugänglichkeit. \n Zusatzleistungen wie Imprägnierung oder Fugenreinigung möglich."
+    "footer": "Hygienische Reinigung mit professionellen Reinigungsmitteln  \n Preise variieren je nach Fläche, Verschmutzung und Zugänglichkeit. \n Zusatzleistungen wie Imprägnierung oder Fugenreinigung möglich."
   },
   "teamsection": {
     "title": "Professionelle Reinigung für Ihr Zuhause",
@@ -314,8 +331,8 @@
           "Die Zahlung erfolgt innerhalb von 7 Tagen nach Rechnung per Überweisung.",
           "Mahngebühr: 5 €.",
           "Mindestbestellwert: 50 €.",
-          "Fahrtkosten innerhalb Braunschweig: 0,50 €/km.",
-          "Fahrtkosten außerhalb Braunschweig: 0,75 €/km."
+          "Fahrtkosten innerhalb Braunschweigs: 10–25 € pauschal.",
+          "Fahrtkosten außerhalb Braunschweigs: 0,75 € / km."
         ]
       },
       {
