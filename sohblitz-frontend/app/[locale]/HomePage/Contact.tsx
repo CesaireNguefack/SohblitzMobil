@@ -16,18 +16,15 @@ export default function ContactSection() {
   return (
     <div
       className="
-        relative md:absolute
-        left-1/2 md:bottom-0
-        -translate-x-1/2 md:translate-y-1/2
-        w-[90%] md:w-[65%]
+        relative mx-auto mt-10 md:mt-12
+        w-[90%] max-w-7xl md:w-[85%] lg:w-[80%] xl:w-[75%]
         bg-white/95 backdrop-blur-md
         rounded-2xl shadow-xl
         p-6 md:p-8
-        z-50
-        mt-10 md:mt-0
+        z-20
       "
     >
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 items-start text-left md:text-center">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-start text-left md:text-center">
         <IconCard
           icon={<FaWhatsapp className="text-green-500 text-xl" />}
           title="Hotline"

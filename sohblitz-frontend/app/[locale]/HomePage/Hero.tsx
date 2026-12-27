@@ -8,7 +8,7 @@ export default function Hero() {
 
   return (
     <section
-      className="relative pt-1 md:pt-10 pb-20 md:pb-32 z-10"
+      className="relative pt-1 md:pt-10 z-10"
       style={{
         background:
           "linear-gradient(135deg, #d7e8f2 0%, #a9c9e4 50%, #6fa6d8 100%)",
@@ -16,7 +16,7 @@ export default function Hero() {
     >
       {/* decorative circles */}
       <svg
-        className="absolute right-0 top-0 h-full opacity-30"
+        className="pointer-events-none absolute right-0 top-0 h-full opacity-30"
         viewBox="0 0 800 800"
         fill="none"
       >
@@ -24,6 +24,9 @@ export default function Hero() {
         <circle cx="650" cy="200" r="350" stroke="white" strokeWidth="1" />
         <circle cx="650" cy="200" r="450" stroke="white" strokeWidth="1" />
       </svg>
+
+      {/* Keep the contact card across the two section backgrounds. */}
+      <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-12 bg-[#f7f8fb] md:h-16" />
 
       {/* CONTAINER */}
       <div className="relative max-w-7xl mx-auto px-4 md:px-10">
