@@ -24,7 +24,7 @@ export default function ContactSection() {
         z-20
       "
     >
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-start text-left md:text-center">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-start text-left">
         <IconCard
           icon={<FaWhatsapp className="text-green-500 text-xl" />}
           title="Hotline"
@@ -39,7 +39,7 @@ export default function ContactSection() {
         <IconCard
           icon={<Mail />}
           title="Email"
-          description="sohblitz.mobil@web.de" 
+          description={<span className="[overflow-wrap:anywhere]">sohblitz.mobil@web.de</span>}
         />
 
         <IconCard

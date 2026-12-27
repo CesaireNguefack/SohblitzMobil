@@ -14,7 +14,7 @@ export default function IconCard({
   return (
     <div
       onClick={onClick}
-      className="flex flex-col items-start md:items-center gap-3 cursor-pointer"
+      className="flex min-w-0 flex-col items-start gap-3 text-left"
     >
       {/* TOP ROW (mobile) */}
       <div className="flex items-center gap-3   md:gap-2">
@@ -41,7 +41,7 @@ export default function IconCard({
       </div>
 
       {/* DESCRIPTION */}
-      <p className="text-sm md:text-base font-semibold text-gray-800 break-all text-center md:text-center">
+      <p className="w-full break-normal text-sm font-semibold text-gray-800 md:text-base [hyphens:none]">
         {description}
       </p>
     </div>
